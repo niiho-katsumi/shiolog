@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# しおログ
+## アプリケーション概要
+しおログは、レシピや献立の塩分量を記録・管理できるWebアプリケーションです。
+減塩に取り組む人が、日々の食事に含まれる塩分量を把握し、継続的に塩分管理を行えることを目的としています。
+## 開発背景
+日々の食事でどのくらいの塩分を摂取しているのか把握することは簡単ではありません。
+そこで、自分でレシピを登録することで推定塩分量を確認でき、さらに献立単位で塩分量を管理できるサービスを開発しています。
+## 使用技術
+- フロントエンド
+  - Next.js
+  - TypeScript
+  - Tailwind CSS
+- バックエンド
+  - Next.js(Route Handler)
+  - Prisma
+- データベース
+  - PostgreSQL（Supabase）
+- 認証
+  - Supabase Auth
+- データフェッチ・サーバー状態管理
+  - TanStack Query
+## 機能一覧
+- ユーザー認証
+  - メールアドレス・パスワード
+  - Googleアカウント
+- レシピ管理
+  - レシピ登録
+  - レシピ編集
+  - レシピ削除
+  - 推定塩分量計算
+- 献立管理
+  - 献立登録
+  - 献立編集
+  - 献立削除
+  - 献立全体の推定塩分量表示
